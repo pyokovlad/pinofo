@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valorant Valentine</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <div id="screen1" class="screen">
+      <div class="text">Никит амм....</div>
+      <div class="text">Задам тебе только один вопрос...</div>
+      <div class="text">ммм есля я буду Вайпер,<br>то будешь ли ты моим Чембером???</div>
+      <div class="btns">
+        <button class="btn btn-yes" onclick="showFinal()">ДА</button>
+        <button class="btn btn-no" onclick="goToScreen2()">НЕТ</button>
+      </div>
+    </div>
+
+    <div id="screen2" class="screen hidden">
+      <div class="text">эм наверное это был мисклик да</div>
+      <div class="btns">
+        <button class="btn btn-yes" onclick="showFinal()">ДА</button>
+        <button class="btn btn-no" onclick="goToScreen3()">НЕТ</button>
+      </div>
+    </div>
+
+    <div id="screen3" class="screen hidden">
+      <div class="text">ЭМ ТЫ НЕ ПОПАДАЕШЬ ПОТКНОПОЧКЕ?!!??!</div>
+      <div class="btns" id="btnsContainer">
+        <button class="btn btn-yes" onclick="showFinal()">ДА</button>
+        <button 
+          class="btn btn-no" 
+          id="btnNo"
+          onmouseover="teleportNo()"
+        >НЕТ</button>
+      </div>
+    </div>
+
+    <div id="finalScreen" class="screen hidden">
+      <div class="final-text">RADIANT LOVE UNLOCKED!</div>
+      <div class="subtext">Ты мой главный агент ❤️</div>
+    </div>
+  </div>
+    <audio id="missSound" src="teleport.mp3" preload="auto"></audio>
+    <div id="flash" class="hidden"></div>
+    <div id="bulletTrail" class="hidden"></div>
+    <div id="missText" class="hidden">MISS</div>
+  <script src="script.js"></script>
+  
+</body>
+</html>
